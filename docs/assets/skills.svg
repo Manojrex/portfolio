@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-label="Skills">
+<rect width="1000" height="330" rx="20" fill="#071426"/>
+<text x="500" y="42" text-anchor="middle" font-family="Segoe UI,Arial" font-size="23" font-weight="800" fill="#e7eefb">⚡ Core Skills</text>
+<text x="36" y="98" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Java / Python</text>
+<rect x="330" y="78" width="520" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="78" width="0" height="26" rx="13" fill="#f59e0b"><animate attributeName="width" values="0;468;468" keyTimes="0;.55;1" dur="3.4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="36" y="146" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">React / TypeScript</text>
+<rect x="330" y="126" width="520" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="126" width="0" height="26" rx="13" fill="#22d3ee"><animate attributeName="width" values="0;457;457" keyTimes="0;.55;1" dur="3.4s" begin="0.25s" repeatCount="indefinite"/></rect>
+<text x="36" y="194" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Node / Express / SQL</text>
+<rect x="330" y="174" width="520" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="174" width="0" height="26" rx="13" fill="#22c55e"><animate attributeName="width" values="0;442;442" keyTimes="0;.55;1" dur="3.4s" begin="0.5s" repeatCount="indefinite"/></rect>
+<text x="36" y="242" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Cybersecurity</text>
+<rect x="330" y="222" width="520" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="222" width="0" height="26" rx="13" fill="#ef4444"><animate attributeName="width" values="0;447;447" keyTimes="0;.55;1" dur="3.4s" begin="0.75s" repeatCount="indefinite"/></rect>
+<text x="36" y="290" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Machine Learning / AI</text>
+<rect x="330" y="270" width="520" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="270" width="0" height="26" rx="13" fill="#a78bfa"><animate attributeName="width" values="0;426;426" keyTimes="0;.55;1" dur="3.4s" begin="1.0s" repeatCount="indefinite"/></rect>
+<text x="500" y="316" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12.5" fill="#64748b">B.E. Information Science · DSATM · CGPA 8.87/10 · Class of 2027</text></svg>
